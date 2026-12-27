@@ -61,6 +61,11 @@ footer{text-align:center;padding:36px 24px;border-top:1px solid var(--border);co
     <form id="checkinForm" action="https://docs.google.com/forms/d/e/1FAIpQLSfr6v9KW0yz0GOfH5uczl5zv8lKeUupguh74Hmbqv4Dx5Yxlg/formResponse" method="POST" target="hidden_iframe">
       <input type="hidden" name="entry.1526204205" value="Villa B">
       <div class="field">
+        <label>Number of Guests in Your Group <span class="ja">/ ご一行の宿泊人数</span><span class="req">*</span></label>
+        <input type="text" name="entry.741685842" required inputmode="numeric" pattern="[0-9]{1,2}" placeholder="e.g. 8">
+        <p class="taxnote" style="text-align:left;font-size:12px;line-height:1.7;margin:8px 0 0">Required by Hakuba Village rules (accommodation tax). We will collect it from you during your stay.<br>白馬村の規定（宿泊税）です。ご滞在中にご請求いたします。<br>白馬村規定（住宿稅），我們會在您住宿期間向您請款。</p>
+      </div>
+      <div class="field">
         <label>Full Name <span class="ja">/ 氏名</span><span class="req">*</span></label>
         <input type="text" name="entry.1376044582" required placeholder="e.g. Taro Yamada">
       </div>
@@ -80,15 +85,7 @@ footer{text-align:center;padding:36px 24px;border-top:1px solid var(--border);co
         <label>Address <span class="ja">/ 住所</span><span class="req">*</span></label>
         <input type="text" name="entry.1939527725" required placeholder="Home address / ご自宅の住所">
       </div>
-      <div class="field">
-        <label>Passport / ID Photo <span class="ja">/ 護照・身分証写真</span><span class="req">*</span></label>
-        <label class="file-field" id="fileField">
-          <div class="ic">&#43;</div>
-          <div class="t" id="fileText">Upload a photo of your passport / ID</div>
-          <div class="s">パスポート・身分証の写真をアップロード</div>
-          <input type="file" id="photo" accept="image/*" capture="environment">
-        </label>
-      </div>
+      <p class="consent" style="text-align:left">Passport photo: please send a photo of each guest's passport to booking@1-3rd.com.<br>パスポートの写真は、宿泊される方全員分を booking@1-3rd.com にお送りください。</p>
       <button type="submit" class="submit">Complete Check-in &nbsp;·&nbsp; 登録する</button>
       <p class="consent">Your details are used solely for lodging registration as required by Japanese law.<br>ご登録情報は宿泊者名簿の作成のみに使用されます。</p>
     </form>
@@ -104,8 +101,6 @@ footer{text-align:center;padding:36px 24px;border-top:1px solid var(--border);co
 <iframe name="hidden_iframe" id="hidden_iframe" style="display:none"></iframe>
 <footer>THE 1/3rd HAKUBA Villa B &nbsp;·&nbsp; Hakuba, Nagano, Japan</footer>
 <script>
-  var ff=document.getElementById('fileField'),ft=document.getElementById('fileText'),ph=document.getElementById('photo');
-  ph.addEventListener('change',function(){ if(ph.files.length){ ff.classList.add('filled'); ft.textContent=ph.files[0].name; }});
   var submitted=false;
   document.getElementById('checkinForm').addEventListener('submit',function(){ submitted=true; });
   document.getElementById('hidden_iframe').addEventListener('load',function(){
