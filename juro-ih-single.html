@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#ffffff">
+<title>IH Cooktop (1 burner) — The 1/3rd Private Bathhouse Villa</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400&family=Jost:wght@200;300;400&family=Noto+Sans+JP:wght@300;400&family=Noto+Sans+SC:wght@300;400&family=Noto+Sans+TC:wght@300;400&family=Noto+Serif+JP:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--gold:#1b3a6b;--gold-light:#2c5596;--stone:#6880a4;--text:#16294a;--text-body:#2b3d5c;--border:rgba(27,58,107,0.28);--card:#f4f7fb;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:var(--bg);color:var(--text);font-family:'Jost','Noto Sans SC','Noto Sans TC','Noto Sans JP',sans-serif;font-weight:300;min-height:100vh;}
+.header{background:var(--bg);border-bottom:3px double var(--gold);padding:20px 24px;display:flex;align-items:center;justify-content:center;position:sticky;top:0;z-index:10;}
+.header-brand{font-family:'Cormorant Garamond','Noto Serif JP',serif;font-size:20px;color:var(--gold);letter-spacing:0.08em;}
+.lang-bar{display:flex;justify-content:center;border-bottom:1px solid var(--border);}
+.lang-btn{background:none;border:none;padding:12px 20px;font-family:inherit;font-size:12px;letter-spacing:0.2em;text-transform:uppercase;color:var(--stone);cursor:pointer;border-bottom:2px solid transparent;}
+.lang-btn.active{color:var(--text);border-bottom-color:var(--gold);}
+.content{display:none;max-width:680px;margin:0 auto;padding:44px 24px 80px;}
+.content.active{display:block;}
+.device-label{font-size:10px;letter-spacing:0.4em;text-transform:uppercase;color:var(--gold);margin-bottom:10px;}
+.device-title{font-family:'Cormorant Garamond','Noto Serif JP',serif;font-size:clamp(28px,6vw,42px);font-weight:400;line-height:1.15;margin-bottom:6px;}
+.device-model{font-size:10px;letter-spacing:0.25em;color:var(--stone);text-transform:uppercase;margin-bottom:34px;}
+.steps{list-style:none;display:flex;flex-direction:column;gap:16px;}
+.steps li{position:relative;padding-left:40px;font-size:15px;line-height:1.8;color:var(--text-body);}
+.step-num{position:absolute;left:0;top:2px;width:24px;height:24px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--gold);}
+.note{margin-top:24px;padding:16px 20px;background:var(--card);border-left:2px solid var(--gold);font-size:13px;color:var(--text-body);line-height:1.8;}
+.note strong{color:var(--gold);}
+footer{text-align:center;padding:36px 24px;border-top:1px solid var(--border);color:var(--stone);font-size:11px;letter-spacing:0.2em;}
+.wave{height:48px;background:var(--gold);}
+@media(max-width:480px){.content{padding:32px 16px 60px;}}
+</style></head><body>
+<div class="header"><div class="header-brand">The 1/3rd Private Bathhouse Villa</div></div>
+<div class="lang-bar"><button class="lang-btn active" onclick="sw('en',this)">English</button><button class="lang-btn" onclick="sw('ja',this)">日本語</button><button class="lang-btn" onclick="sw('zh',this)">繁體</button><button class="lang-btn" onclick="sw('zhcn',this)">简体</button></div>
+<div id="en" lang="en" class="content active"><div class="device-label">Kitchen</div><div class="device-title">IH Cooktop (1 burner)</div><div class="device-model">Yamazen</div><ol class="steps"><li><span class="step-num">1</span> Put an IH-compatible pan in the centre of the circle.</li><li><span class="step-num">2</span> Press the red <strong>power</strong> button.</li><li><span class="step-num">3</span> Press <strong>加熱 (Heat)</strong>.</li><li><span class="step-num">4</span> Set the heat with <strong>− / +</strong> (levels 1–6).</li><li><span class="step-num">5</span> When finished, press the power button to turn it off.</li></ol><div class="note"><strong>保温</strong> = keep warm. <strong>揚げ物</strong> = deep-frying, which needs a flat pan 18–22 cm wide.</div><div class="note"><strong>Hot!</strong> The glass stays hot after cooking. Never leave it unattended.</div></div><div id="ja" lang="ja" class="content"><div class="device-label">キッチン</div><div class="device-title">IHクッキングヒーター（1口）</div><div class="device-model">Yamazen</div><ol class="steps"><li><span class="step-num">1</span> IH対応の鍋を円の中央に置きます。</li><li><span class="step-num">2</span> 赤い<strong>電源ボタン</strong>を押します。</li><li><span class="step-num">3</span> <strong>「加熱」</strong>を押します。</li><li><span class="step-num">4</span> <strong>− / +</strong>で火力を調節します（1〜6）。</li><li><span class="step-num">5</span> 終わったら電源ボタンを押して切ります。</li></ol><div class="note"><strong>保温</strong>ボタンと<strong>揚げ物</strong>ボタンもあります。揚げ物は直径18〜22cmの底が平らな鍋を使ってください。</div><div class="note"><strong>高温注意：</strong>使用中はそばを離れないでください。</div></div><div id="zh" lang="zh-Hant" class="content"><div class="device-label">廚房</div><div class="device-title">IH 電磁爐（單口）</div><div class="device-model">Yamazen</div><ol class="steps"><li><span class="step-num">1</span> 把 IH 可用的鍋子放在圓圈中央。</li><li><span class="step-num">2</span> 按紅色<strong>電源鍵</strong>。</li><li><span class="step-num">3</span> 按<strong>「加熱」</strong>。</li><li><span class="step-num">4</span> 用 <strong>− / +</strong> 調火力（1～6）。</li><li><span class="step-num">5</span> 用完按電源鍵關閉。</li></ol><div class="note"><strong>保温</strong>＝保溫；<strong>揚げ物</strong>＝油炸，需用直徑 18～22 公分的平底鍋。</div><div class="note"><strong>小心燙：</strong>使用中請勿離開。</div></div><div id="zhcn" lang="zh-Hans" class="content"><div class="device-label">厨房</div><div class="device-title">IH 电磁炉（单口）</div><div class="device-model">Yamazen</div><ol class="steps"><li><span class="step-num">1</span> 把 IH 可用的锅放在圆圈中央。</li><li><span class="step-num">2</span> 按红色<strong>电源键</strong>。</li><li><span class="step-num">3</span> 按<strong>「加熱」</strong>。</li><li><span class="step-num">4</span> 用 <strong>− / +</strong> 调火力（1～6）。</li><li><span class="step-num">5</span> 用完按电源键关闭。</li></ol><div class="note"><strong>保温</strong>＝保温；<strong>揚げ物</strong>＝油炸，需用直径 18～22 厘米的平底锅。</div><div class="note"><strong>小心烫：</strong>使用中请勿离开。</div></div><div class="wave"></div>
+<footer>The 1/3rd Private Bathhouse Villa · Hakuba, Nagano</footer>
+<script>function sw(l,b){document.querySelectorAll('.content').forEach(e=>e.classList.remove('active'));document.querySelectorAll('.lang-btn').forEach(e=>e.classList.remove('active'));document.getElementById(l).classList.add('active');b.classList.add('active');}</script>
+</body></html>

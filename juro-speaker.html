@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#ffffff">
+<title>Bluetooth Speaker — The 1/3rd Private Bathhouse Villa</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400&family=Jost:wght@200;300;400&family=Noto+Sans+JP:wght@300;400&family=Noto+Sans+SC:wght@300;400&family=Noto+Sans+TC:wght@300;400&family=Noto+Serif+JP:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--gold:#1b3a6b;--gold-light:#2c5596;--stone:#6880a4;--text:#16294a;--text-body:#2b3d5c;--border:rgba(27,58,107,0.28);--card:#f4f7fb;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:var(--bg);color:var(--text);font-family:'Jost','Noto Sans SC','Noto Sans TC','Noto Sans JP',sans-serif;font-weight:300;min-height:100vh;}
+.header{background:var(--bg);border-bottom:3px double var(--gold);padding:20px 24px;display:flex;align-items:center;justify-content:center;position:sticky;top:0;z-index:10;}
+.header-brand{font-family:'Cormorant Garamond','Noto Serif JP',serif;font-size:20px;color:var(--gold);letter-spacing:0.08em;}
+.lang-bar{display:flex;justify-content:center;border-bottom:1px solid var(--border);}
+.lang-btn{background:none;border:none;padding:12px 20px;font-family:inherit;font-size:12px;letter-spacing:0.2em;text-transform:uppercase;color:var(--stone);cursor:pointer;border-bottom:2px solid transparent;}
+.lang-btn.active{color:var(--text);border-bottom-color:var(--gold);}
+.content{display:none;max-width:680px;margin:0 auto;padding:44px 24px 80px;}
+.content.active{display:block;}
+.device-label{font-size:10px;letter-spacing:0.4em;text-transform:uppercase;color:var(--gold);margin-bottom:10px;}
+.device-title{font-family:'Cormorant Garamond','Noto Serif JP',serif;font-size:clamp(28px,6vw,42px);font-weight:400;line-height:1.15;margin-bottom:6px;}
+.device-model{font-size:10px;letter-spacing:0.25em;color:var(--stone);text-transform:uppercase;margin-bottom:34px;}
+.steps{list-style:none;display:flex;flex-direction:column;gap:16px;}
+.steps li{position:relative;padding-left:40px;font-size:15px;line-height:1.8;color:var(--text-body);}
+.step-num{position:absolute;left:0;top:2px;width:24px;height:24px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--gold);}
+.note{margin-top:24px;padding:16px 20px;background:var(--card);border-left:2px solid var(--gold);font-size:13px;color:var(--text-body);line-height:1.8;}
+.note strong{color:var(--gold);}
+footer{text-align:center;padding:36px 24px;border-top:1px solid var(--border);color:var(--stone);font-size:11px;letter-spacing:0.2em;}
+.wave{height:48px;background:var(--gold);}
+@media(max-width:480px){.content{padding:32px 16px 60px;}}
+</style></head><body>
+<div class="header"><div class="header-brand">The 1/3rd Private Bathhouse Villa</div></div>
+<div class="lang-bar"><button class="lang-btn active" onclick="sw('en',this)">English</button><button class="lang-btn" onclick="sw('ja',this)">日本語</button><button class="lang-btn" onclick="sw('zh',this)">繁體</button><button class="lang-btn" onclick="sw('zhcn',this)">简体</button></div>
+<div id="en" lang="en" class="content active"><div class="device-label">Room</div><div class="device-title">Bluetooth Speaker</div><div class="device-model">Edifier MP230</div><ol class="steps"><li><span class="step-num">1</span> Press and hold the <strong>power</strong> button until the light comes on.</li><li><span class="step-num">2</span> Press the <strong>Bluetooth</strong> button. On your phone, open Bluetooth and choose the <strong>EDIFIER</strong> speaker.</li><li><span class="step-num">3</span> Use <strong>▶❙❙</strong> to play or pause and <strong>− / +</strong> for volume.</li><li><span class="step-num">4</span> When finished, press and hold the power button to turn it off.</li></ol><div class="note">Please keep the volume low at night.</div></div><div id="ja" lang="ja" class="content"><div class="device-label">お部屋</div><div class="device-title">Bluetoothスピーカー</div><div class="device-model">Edifier MP230</div><ol class="steps"><li><span class="step-num">1</span> <strong>電源ボタン</strong>をランプが点くまで長押しします。</li><li><span class="step-num">2</span> <strong>Bluetoothボタン</strong>を押し、スマートフォンの Bluetooth 設定で <strong>EDIFIER</strong> を選びます。</li><li><span class="step-num">3</span> <strong>▶❙❙</strong>で再生・一時停止、<strong>− / +</strong>で音量を調節します。</li><li><span class="step-num">4</span> 使い終わったら電源ボタンを長押しして切ります。</li></ol><div class="note">夜間は音量を控えめにお願いします。</div></div><div id="zh" lang="zh-Hant" class="content"><div class="device-label">房間</div><div class="device-title">藍牙喇叭</div><div class="device-model">Edifier MP230</div><ol class="steps"><li><span class="step-num">1</span> 按住<strong>電源鍵</strong>直到指示燈亮起。</li><li><span class="step-num">2</span> 按<strong>藍牙鍵</strong>，在手機的藍牙設定裡選 <strong>EDIFIER</strong>。</li><li><span class="step-num">3</span> <strong>▶❙❙</strong> 播放／暫停，<strong>− / +</strong> 調整音量。</li><li><span class="step-num">4</span> 用完按住電源鍵關機。</li></ol><div class="note">晚上請調低音量。</div></div><div id="zhcn" lang="zh-Hans" class="content"><div class="device-label">房间</div><div class="device-title">蓝牙音箱</div><div class="device-model">Edifier MP230</div><ol class="steps"><li><span class="step-num">1</span> 按住<strong>电源键</strong>直到指示灯亮起。</li><li><span class="step-num">2</span> 按<strong>蓝牙键</strong>，在手机的蓝牙设置里选 <strong>EDIFIER</strong>。</li><li><span class="step-num">3</span> <strong>▶❙❙</strong> 播放／暂停，<strong>− / +</strong> 调整音量。</li><li><span class="step-num">4</span> 用完按住电源键关机。</li></ol><div class="note">晚上请调低音量。</div></div><div class="wave"></div>
+<footer>The 1/3rd Private Bathhouse Villa · Hakuba, Nagano</footer>
+<script>function sw(l,b){document.querySelectorAll('.content').forEach(e=>e.classList.remove('active'));document.querySelectorAll('.lang-btn').forEach(e=>e.classList.remove('active'));document.getElementById(l).classList.add('active');b.classList.add('active');}</script>
+</body></html>
